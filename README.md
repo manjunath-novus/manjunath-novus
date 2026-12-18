@@ -80,6 +80,9 @@ decisions.
 ---
 
 ### [CivicAI](https://github.com/manjunath-novus/CivicAI)
+# CivicAI
+
+[![CivicAI CI](https://github.com/manjunath-novus/CivicAI/actions/workflows/ci.yml/badge.svg)](https://github.com/manjunath-novus/CivicAI/actions/workflows/ci.yml)
 
 A municipal grievance management platform supporting citizens,
 administrators and municipal officers.
