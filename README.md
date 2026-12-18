@@ -1,165 +1,112 @@
-<!-- ===================================================== -->
-<!--                  NOVUS ENGINEERING                   -->
-<!-- ===================================================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:164E63&height=230&section=header&text=MANJUNATH&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%7C%20CLOUD%20%7C%20INNOVATION&descSize=14&descAlignY=63&animation=fadeIn" width="100%"/>
-</p>
+# Manjunath
 
-<h3 align="center">
-  Building technology. Solving problems. Engineering the future.
-</h3>
+### Python Backend Engineering · Distributed Systems · Cloud Computing
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Aspiring+Software+Engineer;Exploring+Cloud+%26+Cybersecurity;Turning+Ideas+Into+Real+Projects" />
-</p>
+Computer Science Engineering Student · Bengaluru, India
 
-<p align="center">
-  <a href="https://github.com/manjunath-novus">
-    <img src="https://img.shields.io/badge/GitHub-Manjunath--Novus-111827?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Software%20%26%20Cloud-0E7490?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-166534?style=flat-square"/>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manjunath-novus)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:manjunath.novus@gmail.com)
+
+</div>
 
 ---
 
-## 01. / ABOUT ME
+## About Me
 
-I'm a Computer Science Engineering student interested in building practical software solutions and understanding the engineering behind modern technology.
+I'm a Computer Science Engineering student focused on backend
+development, database systems and cloud computing.
 
-My interests span software development, cloud computing, cybersecurity and intelligent applications.
+I build applications using Python, FastAPI, PostgreSQL and Redis,
+with a particular interest in how software systems handle
+concurrency, failures, security and scalability.
 
-- 🎓 Computer Science Engineering student.
-- 💻 Building full-stack applications and backend systems.
-- ☁️ Exploring Microsoft Azure and cloud architecture.
-- 🔐 Developing cloud security and monitoring solutions.
-- 🧠 Practicing Java, Data Structures and Algorithms.
-- 🎯 Working towards becoming a Software Engineer at Microsoft.
+Currently, I am:
 
-> I believe the best way to learn engineering is to build, experiment, solve problems and keep improving.
-
----
-
-## 02. / TECHNICAL ARSENAL
-
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,ts&theme=dark"/>
-</p>
-
-**Frontend & Backend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark"/>
-</p>
-
-**Databases & Infrastructure**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,firebase,prisma,docker&theme=dark"/>
-</p>
-
-**Cloud & Developer Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,git,github,vscode,postman,linux&theme=dark"/>
-</p>
+- Building backend systems and REST APIs.
+- Practicing data structures and algorithms using Python.
+- Studying distributed systems and database internals.
+- Preparing for AWS Cloud Practitioner and MongoDB certifications.
+- Seeking backend engineering internships and entry-level
+  software engineering opportunities.
 
 ---
 
-## 03. / SELECTED ENGINEERING PROJECTS
+## Technical Skills
 
-### 🔐 Cloud Security Intelligence
-
-A cloud security intelligence platform focused on cloud account integration, security scanning and backend-driven security analysis.
-
-**Core technologies:** TypeScript · Express.js · PostgreSQL · Prisma · Redis · Docker
-
-**Engineering focus:**
-- Backend API development.
-- Cloud account integration.
-- Security scan execution.
-- Database-backed security operations.
-
----
-
-### 👔 AI Fashion
-
-An AI-powered wardrobe and outfit recommendation application designed to make clothing organization and outfit discovery easier.
-
-**Core technologies:** Next.js · React · Firebase · Firestore
-
-**Engineering focus:**
-- Digital wardrobe management.
-- Outfit recommendations.
-- Image handling and compression.
-- Cloud-based data management.
-
----
-
-### 🌐 CareerPing
-
-A student-focused platform designed to make educational and career information easier to discover.
-
-**Live application:** 
-
-**Engineering focus:**
-- Examination information.
-- Eligibility and career opportunities.
-- Educational resources.
-- Student-focused information architecture.
-
----
-
-## 04. / CURRENT OPERATIONS
-
-| Area | Current Direction |
+| Category | Technologies |
 |---|---|
-| Cloud Computing | Microsoft Azure |
-| Cloud Security | IAM, Zero Trust, Security Scanning |
-| Programming | Java, C++, Python |
-| Problem Solving | DSA and Algorithms |
-| Development | Full-Stack Engineering |
-| Infrastructure | Docker, PostgreSQL, Redis |
+| Languages | Python, SQL, TypeScript, JavaScript |
+| Backend | FastAPI, SQLAlchemy, REST APIs |
+| Databases | PostgreSQL, Redis |
+| Frontend | React, Next.js |
+| Cloud & DevOps | Docker, GitHub Actions, Azure fundamentals |
+| Testing | Pytest, Unit Testing, Integration Testing |
+| Development Tools | Git, GitHub, Linux, Postman |
+| Currently Learning | AWS, MongoDB, Distributed Systems |
 
 ---
 
-## 05. / GITHUB ACTIVITY
+## Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manjunath-novus&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" height="165"/>
-  <img src="https://streak-stats-lime.vercel.app?user=manjunath-novus&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" height="165"/>
-</p>
+### [LLM Gateway](https://github.com/manjunath-novus/llm-gateway)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manjunath-novus&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+An asynchronous API gateway for managing requests across
+large language model providers.
 
----
+- API key authentication and usage tracking
+- Redis-backed rate limiting and budget management
+- Provider fallback routing and retry orchestration
+- Circuit breakers and integration testing
 
-## 06. / CONNECT
-
-<p align="center">
-  <a href="https://github.com/manjunath-novus">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="mailto:manjunath.novus@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+**Technologies:** Python · FastAPI · Redis · PostgreSQL · SQLAlchemy
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:020617&height=120&section=footer"/>
-</p>
+### [Cloud Security Intelligence](https://github.com/manjunath-novus/cloud-security-intelligence)
 
-<h3 align="center">
-  LEARN. BUILD. BREAK. IMPROVE. REPEAT.
-</h3>
+A multi-tenant cloud security platform for evaluating resource
+configurations, identifying IAM risks and tracking remediation
+decisions.
 
-<p align="center">
-  <i>Engineering is a journey, not a destination.</i>
-</p>
+- Organization-scoped authentication and authorization
+- Azure resource configuration evaluation
+- Risk scoring and security finding management
+- Simulated resource discovery and remediation approvals
+
+**Technologies:** Python · FastAPI · PostgreSQL · Next.js · Docker
+
+---
+
+### [CivicAI](https://github.com/manjunath-novus/CivicAI)
+
+A municipal grievance management platform supporting citizens,
+administrators and municipal officers.
+
+- Role-based complaint management
+- ML-assisted complaint classification
+- Knowledge retrieval and notification workflows
+- Automated testing and container validation
+
+**Technologies:** Python · FastAPI · React · PostgreSQL · Docker
+
+---
+
+## Engineering Interests
+
+- Backend architecture and API design
+- Database transactions and concurrency
+- Distributed systems and fault tolerance
+- Cloud infrastructure and automation
+- Software testing and reliability
+
+---
+
+## Connect
+
+- [GitHub](https://github.com/manjunath-novus)
+- [Email](mailto:manjunath.novus@gmail.com)
+
+Open to software engineering internships, entry-level backend
+roles and meaningful open-source collaboration.
